@@ -29,6 +29,9 @@ Portals allow players to be randomly teleported upon entering them. These portal
 
 * **{World}** is the world for players to be randomly taken to, and if not specified will default to the current world. 
 
+**Example of portal creation after selection:**
+![Example](https://media.giphy.com/media/g1qvb5ShDnKjm/giphy.gif)
+
 ---
 
 ## Deleting a Portal
