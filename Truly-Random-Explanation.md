@@ -1,6 +1,8 @@
 ![Logo](http://i.imgur.com/AAKjFOE.png)
 ***
-Most plugin use a method supplied by Java to get a random number, However in my plugin you have the ability to enable a new number generator that is "true" random. The RandomOrg method gets its numbers from http://random.org. Why? What's this fuss about true randomness?
+Most plugin use a method supplied by Java to get a random number, However in my plugin you have the ability to enable a new number generator that is "true" random. The RandomOrg method gets its numbers from http://random.org. 
+
+## Why? What's this fuss about true randomness?
 
 Perhaps you have wondered how predictable machines like computers can generate randomness. In reality, most random numbers used in computer programs are pseudo-random, which means they are generated in a predictable fashion using a mathematical formula. This is fine for many purposes, but it may not be random in the way you expect if you're used to dice rolls and lottery drawings.
 
