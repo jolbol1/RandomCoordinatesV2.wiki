@@ -5,9 +5,9 @@
 
 #Teleport Settings
 
-MaxCoordinate: 5000
+MaxCoordinate: 5000 - Sets the outer boundary for randomly teleporting. ([Click Here for More](https://github.com/jolbol1/RandomCoordinatesV2/wiki/World-Settings#what-is-the-max-min-and-center))
 
-MinCoordinate: 0
+MinCoordinate: 0 - Sets the minimum coordinate that the random location must exceed. ([Click Here for More](https://github.com/jolbol1/RandomCoordinatesV2/wiki/World-Settings#what-is-the-max-min-and-center))
 
 CooldownTime: 5
 
