@@ -30,4 +30,15 @@ This plugin is not just a command, You can also set up random teleport portals. 
 * Place nether portal blocks inside of the portal, as well as flowing water / lava without it spreading outwards
 
 ---
+![Warps](http://i.imgur.com/m4XjicW.png)
+
+Alongside teleporting to random coordinates, you can also allow them to be teleported to a random warp, a preset location. This enables you to have warps in the world, but it be random as to which one they go to. Furthermore, you can change the methods of Signs, Portals and Commands in order to only go to the warps.
+
+**Alongside these features, you can also:**
+* Disable warping cross world, Will only warp to ones in current world
+* Charge for using the warps
+* Use a command just for warps
+
+---
+![Signs](http://i.imgur.com/CLT0OGG.png)
 
