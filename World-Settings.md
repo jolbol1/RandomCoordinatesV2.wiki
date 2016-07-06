@@ -10,4 +10,4 @@ Using these commands, you can adjust the Max, Min and center for a specific worl
 ### Center
 **Setting the center:**
 
-1. Stand in the location where you want the center to be and use command, /RC set {World} center - where {World} is the current world
+1. Stand in the location where you want the center to be and use command, **/RC set {World} center** - where **{World}** is the current world
