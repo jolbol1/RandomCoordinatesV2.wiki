@@ -31,4 +31,5 @@ If done correctly, It should turn green and you're ready to go!
 2. On line 3, Type the cost in a format like so: 10.0
 
 **Example:**
+
 ![Example](http://i.imgur.com/SQ55b9Z.png)
