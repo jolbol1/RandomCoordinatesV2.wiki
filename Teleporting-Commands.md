@@ -11,6 +11,8 @@
 
 * **{World} {Max} {Min} are not required, but can be specified if wanted. e.g You can just do /RC Player {Name}**
 
+---
+
 ### {Max} and {Min}
 
 This sets the boundary for teleporting, Maximum means that they cannot randomly teleport to a location beyond that coordinate and Minimum means they cannot teleport to a location before that coordinate. This creates a square boundary.
