@@ -18,6 +18,7 @@ The main feature of this plugin, is to teleport a player to a random location. T
 * Ability to allow players a set invulnerable time when teleported
 * Ability to play sound and effect to the player on teleport
 * Ability to set the price of the command
+
 ---
 ![Portals](http://i.imgur.com/rIvwyS6.png)
 
