@@ -5,9 +5,9 @@
 
 #Teleport Settings
 
-MaxCoordinate: 3000
+MaxCoordinate: 5000
 
-MinCoordinate: 1000
+MinCoordinate: 0
 
 CooldownTime: 5
 
@@ -34,7 +34,7 @@ BannedWorlds:
 
 #Safety Checks
 
-CheckingRadius: 20
+CheckingRadius: 100
 
 Factions: false
 
@@ -55,7 +55,7 @@ Regions:
 
 #On Join Features
 
-OnJoin: true
+OnJoin: false
 
 OnJoinCommand: none
 
