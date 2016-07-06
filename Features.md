@@ -22,7 +22,7 @@ The main feature of this plugin, is to teleport a player to a random location. T
 ---
 ![Safety Checks](http://i.imgur.com/ug1Glsg.png)
 
-Teleporting to a random location could be dangerous, there could be lava etc. This is why in this plugin, you can only teleport if the location is free of such things!. It also wont teleport you into water, because who wants to be out in the ocean! In the event there is something there that could hurt you, You could always make the Invulnerable time longer!
+Teleporting to a random location could be dangerous, there could be lava etc. This is why in this plugin, you can only teleport if the location is free of such things!. It also wont teleport you into water, because who wants to be out in the ocean! In the event there is something there that could hurt you, You could always make the Invulnerable time longer! Not only this, but many claim that on slow servers, there is a chance you may teleport in a wall, With this plugin, If suffocating in the wall after teleport, you'll be taken to the surface!
 
 **Not only does it check for environment damage, you can also make it avoid claims such as:**
 * Factions
