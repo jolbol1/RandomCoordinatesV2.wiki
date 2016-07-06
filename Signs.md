@@ -10,6 +10,7 @@ Signs allow users to right / left click on them, teleporting them to a random co
 ## How?
 ###Basic Sign:
 1. Place down a sign, and on the first line type "[RandomCoords]"
+
 If done correctly, It should turn green and you're ready to go!
 
 **Example:**
@@ -17,3 +18,6 @@ If done correctly, It should turn green and you're ready to go!
 ![Example](http://i.imgur.com/2VAGcUQ.png)
 
 ###Sign With Specific World
+1. Place down a sign, and on the first line type "[RandomCoords]"
+2. On line 2, Type the world name (Capitalisation matters!)
+
