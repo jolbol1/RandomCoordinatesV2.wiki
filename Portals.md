@@ -5,6 +5,8 @@
 
 Portals allow players to be randomly teleported upon entering them. These portals can be as big as you want them to be, they just have to be a square area. Portals can be set to only do warps via the config (See Configuration page). WorldEdit is no longer required and/or used. 
 
+**/RC Portal List -** Lists all current portals
+
 ---
 
 ## How To Make a Portal:
