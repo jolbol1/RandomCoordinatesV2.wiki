@@ -17,6 +17,7 @@ If done correctly, It should turn green and you're ready to go!
 
 ![Example](http://i.imgur.com/2VAGcUQ.png)
 
+---
 ###Sign With Specific World
 1. Place down a sign, and on the first line type "[RandomCoords]"
 2. On line 2, Type the world name (Capitalisation matters!)
@@ -24,3 +25,10 @@ If done correctly, It should turn green and you're ready to go!
 **Example:**
 
 ![World](http://i.imgur.com/8Jg62Ry.png)
+---
+###Sign with a cost
+1. Place down a sign, and on the first line type "[RandomCoords]"
+2. On line 3, Type the cost in a format like so: 10.0
+
+**Example:**
+![Example](http://i.imgur.com/SQ55b9Z.png)
