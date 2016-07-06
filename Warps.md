@@ -27,4 +27,6 @@ This will set the warp, saved in warps.yml
 
 1. Use the command /RC warp delete {Name} - Where name is the name of the warp you would like to delete.
 
+To see the list of available warps, use /RC warp list
+
 ---
