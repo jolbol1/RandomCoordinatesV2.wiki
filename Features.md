@@ -10,4 +10,12 @@ The main feature of this plugin, is to teleport a player to a random location. T
 * Ability to blacklist worlds
 * Ability to set the center of the Max, Min boundary.
 * Ability to disable teleporting into / nearby to Factions, World Guard regions, WorldBorder plugin, Towny, Grief Prevention Claims, Nearby Players
+* Ability to set a Limit on the amount of times they can Randomly Teleport
+* Ability to teleport players on FIRST join, plus the ability to force a command when done (e.g /SetHome)
+* Ability to set cooldown on the command
+* Ability to set the time between running the command, and actually teleporting
+* Ability to stop them teleporting if they move, or if they are involved in combat
+* Ability to allow players a set invulnerable time when teleported
+* Ability to play sound and effect to the player on teleport
+* Ability to set the price of the command
 
