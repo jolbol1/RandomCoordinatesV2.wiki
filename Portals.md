@@ -34,6 +34,7 @@ Portals allow players to be randomly teleported upon entering them. These portal
 * **{World}** is the world for players to be randomly taken to, and if not specified will default to the current world. 
 
 **Example of portal creation after selection:**
+
 ![Example](https://media.giphy.com/media/g1qvb5ShDnKjm/giphy.gif)
 
 ---
@@ -47,6 +48,7 @@ In order to delete a portal, You must know its name. To see the list of portals 
 * **{Name}** is the name of the portal you want to delete
 
 **Example of deleting a portal:**
+
 ![Example](https://media.giphy.com/media/zxLskHnuL6L4c/giphy.gif)
 
 ---
