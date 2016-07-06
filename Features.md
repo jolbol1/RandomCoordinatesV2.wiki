@@ -38,8 +38,16 @@ Alongside teleporting to random coordinates, you can also allow them to be telep
 * Disable warping cross world, Will only warp to ones in current world
 * Charge for using the warps
 * Use a command just for warps
-* Change the methods of Signs, Portals and Commands in order to only go to the warps.
+* Limit the usage of warps 
+* Change the methods of Signs, Portals and Commands in order to only go to the warps
 
 ---
 ![Signs](http://i.imgur.com/CLT0OGG.png)
+
+Alongside the commands, You can also set up Signs to do the same thing when clicked on. These signs can allow you to set the world they randomly teleport the player in, as well as a per sign price. 
+
+**Alongside these features, you can also:**
+* Limit the usage of signs
+* Stop signs being broken by non-admins
+* Change signs method to only go to random warps (See Warps above)
 
