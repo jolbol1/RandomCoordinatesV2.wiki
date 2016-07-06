@@ -22,3 +22,10 @@ The main feature of this plugin, is to teleport a player to a random location. T
 ---
 ![Portals](http://i.imgur.com/rIvwyS6.png)
 
+This plugin is not just a command, You can also set up random teleport portals. These portals teleport players in the same way the command would when they enter, But they also allow you to randomly teleport them in another world. Thse are incredibly easy to set up and no longer needs WorldEdit to do so!
+
+Alongside these features, you can also:
+* Apply the limiter to portals
+* Charge players for portals
+* Place nether portal blocks inside of the portal, as well as flowing water / lava without it spreading outwards
+
