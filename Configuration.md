@@ -2,7 +2,8 @@
 ***
 
 # Config.YML
-`#Teleport Settings
+
+#Teleport Settings
 MaxCoordinate: 3000
 MinCoordinate: 1000
 CooldownTime: 5
@@ -57,4 +58,4 @@ Limit: 0
 LimitSign: true
 LimitPortals: true
 LimitWarps: true
-LimitCommand: true`
+LimitCommand: true
