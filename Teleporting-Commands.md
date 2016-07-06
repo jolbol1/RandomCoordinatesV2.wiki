@@ -21,4 +21,4 @@ The maximum and minimum is a disntance, for example if the maximum and minimum a
 
 ![Example](http://i.imgur.com/265yW9U.png)
 
-**As stated above, the Max Min are a distance, so if the center was set to X: 100, Z: 100 the above would still be true, but the center coord would be 100, 100.
+**As stated above, the Max Min are a distance, so if the center was set to X: 100, Z: 100 the above would still be true, but the center coord would be 100, 100 (See World Settings for More) **
