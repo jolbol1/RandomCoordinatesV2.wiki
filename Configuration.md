@@ -35,68 +35,78 @@ MinCoordinate: 0 - Sets the minimum coordinate that the random location must exc
 
 #Safety Checks
 
-CheckingRadius: 100
+**CheckingRadius: 100** - The distance from any safety checks it will teleport a player to. E.g, when it checks for a location, if the location is not 100 blocks away from a faction, it will look for a new one.
 
-Factions: false
+**Factions: false** - Wont teleport the player into faction land
 
-GriefPrevention: false
+**GriefPrevention: false** - Wont teleport players into claimed land using the GriefPrevention Plugin
 
-AvoidPlayers: false
+**AvoidPlayers: false** - Wont teleport players if a player is nearby that location (Checking Radius)
 
-Towny: false
+**Towny: false** - Wont teleport players into Towns
 
-WorldBorder: false
+**WorldBorder: false** - Wont teleport players past the WorldBorder PLUGIN world border
 
-WorldGuard: false
+**WorldGuard: false** - Wont teleport players into the banned regions bellow
 
-VanillaBorder: true
+**VanillaBorder: true** - Wont teleport players outside the vanilla world border
 
-Regions:
- - example
+**Regions:** - The regions banned, use allRegions to stop teleporting into all regions
+
+ **- example**
 
 #On Join Features
 
-OnJoin: false
+**OnJoin: false** - If true, The player will teleport on FIRST join
 
-OnJoinCommand: none
+**OnJoinCommand: none** - When teleporting on FIRST join, it will force the player to do this command. none for no command
 
-BonusChest: false
+**BonusChest: false** - When teleporting on FIRST join, a chest will spawn next to the player with the items listed below
 
-BonusChestItems:
- - WOODEN_SWORD
+**BonusChestItems:** - The items to fill the FIRST join chest ([See Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)) - Essentials kits can also be used, Do Essentials,{kitName}. e.g Essentials,tools
+
+ **- WOODEN_SWORD**
 
 # Teleport Method, Can be random or warps
 
-Command: random
+Two options, warps or random. 
 
-All: random
+If warps, When using this specific random teleporting method, Players will only be teleported to a random warp ([See Warps](https://github.com/jolbol1/RandomCoordinatesV2/wiki/Warps))
 
-Others: random
+If random, When using this specific random teleporting method, Players will teleport to a random location.
 
-Portals: random
+**Command: random**
 
-Signs: random
+**All: random**
 
-Join: random
+**Others: random**
+
+**Portals: random**
+
+**Signs: random**
+
+**Join: random**
 
 #Economy Settings
 
-CommandCost: 0
+This sets the price for the specific method. E.g CommandCost: 10.0 would cost the player 10.0 in-game currency to use the feature.
 
-PortalCost: 0
+**CommandCost: 0**
+
+**PortalCost: 0**
 
 #Warp Settings
 
-WarpCrossWorld: true
+**WarpCrossWorld: true** - If true, Players will be able to warp to another world, that is not the one they are in.
 
 #Limiter Settings
 
-Limit: 0
+**Limit: 0** - The number of times the player will be able to use the feature
 
-LimitSign: true
+**LimitSign: true** - if true, When using signs, it will add to their usages.
 
-LimitPortals: true
+**LimitPortals: true** - if true, When using signs, it will add to their usages.
 
-LimitWarps: true
+**LimitWarps: true** - if true, When using signs, it will add to their usages.
 
-LimitCommand: true
+**LimitCommand: true** - if true, When using signs, it will add to their usages.
