@@ -25,6 +25,7 @@ If done correctly, It should turn green and you're ready to go!
 **Example:**
 
 ![World](http://i.imgur.com/8Jg62Ry.png)
+
 ---
 ###Sign with a cost
 1. Place down a sign, and on the first line type "[RandomCoords]"
@@ -33,3 +34,13 @@ If done correctly, It should turn green and you're ready to go!
 **Example:**
 
 ![Example](http://i.imgur.com/SQ55b9Z.png)
+
+---
+###Sign with world, and price
+1. Place down a sign, and on the first line type "[RandomCoords]"
+2. On line 2, Type the world name (Capitalisation matters!)
+3. On line 3, Type the cost in a format like so: 10.0
+
+**Example:**
+
+![Example](http://i.imgur.com/vimsyXj.png)
