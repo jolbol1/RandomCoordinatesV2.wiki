@@ -21,7 +21,7 @@ Portals allow players to be randomly teleported upon entering them. These portal
 
 1. Use /RC Portal Create **{Name} {World}**  (See Below What {} Mean)
 
-**{Name} **is the name you want for the portal
+**{Name}** is the name you want for the portal
 
 **{World}** is the world for players to be randomly taken to, and if not specified will default to the current world. 
 
