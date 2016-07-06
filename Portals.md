@@ -37,4 +37,5 @@ In order to delete a portal, You must know its name. To see the list of portals 
 
 * **{Name}** is the name of the portal you want to delete
 
+---
 
