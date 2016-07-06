@@ -3,4 +3,11 @@
 # Features
 ![TrulyRandom](http://i.imgur.com/nXXzyfC.png)
 ---
-The main feature of this plugin, is to teleport a player to a random location. This location is chosen, and then the necessary checks are carried out to see if the location is safe. The method for gathering a random number in Java may not necessarily be "Truly Random" [(Explanation)](https://github.com/jolbol1/RandomCoordinatesV2/wiki/Truly-Random-Explanation), This is why in my plugin, I have added the ability to use Random.Org to generate a random coordinate!
+The main feature of this plugin, is to teleport a player to a random location. This location is chosen, and then the necessary checks are carried out to see if the location is safe. The method for gathering a random number in Java may not necessarily be "Truly Random" [(Explanation)](https://github.com/jolbol1/RandomCoordinatesV2/wiki/Truly-Random-Explanation), This is why in my plugin, I have added the ability to use Random.Org to generate a random coordinate! 
+
+Features relating to the random teleport function are as follows:
+* Ability to set a global Maximum coordinate and Minimum coordinate, As well as per world.
+* Ability to blacklist worlds
+* Ability to set the center of the Max, Min boundary.
+* Ability to disable teleporting into / nearby to Factions, World Guard regions, WorldBorder plugin, Towny, Grief Prevention Claims, Nearby Players
+
