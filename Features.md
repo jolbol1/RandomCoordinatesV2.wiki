@@ -51,3 +51,7 @@ Alongside the commands, You can also set up Signs to do the same thing when clic
 * Stop signs being broken by non-admins
 * Change signs method to only go to random warps (See Warps above)
 
+---
+![Bonus Chest](http://i.imgur.com/kcuVO1E.png)
+
+This feature directly relates to the OnJoin feature. This is where the player will teleport to a random location on first join. Alongside this I have added an ability to spawn a chest next to them, with various configurable items. If you are using essentials, you can set a kit to be in that chest. Lastly, the chest will only spawn once, on the first join.
