@@ -13,4 +13,5 @@ Place down a sign, and on the first line type "[RandomCoords]"
 If done correctly, It should turn green and you're ready to go!
 
 Example:
+
 ![Example](http://i.imgur.com/2VAGcUQ.png)
