@@ -17,6 +17,10 @@ Portals allow players to be randomly teleported upon entering them. These portal
 2. Left Click to select Position 1 (One corner of the portal)
 3. Right Click to select Position 2 (Corner of portal)
 
+**Example of wand selection:**
+
+![Example](https://media.giphy.com/media/iWZQUfC7iBkvm/giphy.gif)
+
 ---
 
 ### Step Two: Creating
