@@ -46,5 +46,9 @@ In order to delete a portal, You must know its name. To see the list of portals 
 
 * **{Name}** is the name of the portal you want to delete
 
+**Example of deleting a portal:**
+
+![Example](https://media.giphy.com/media/zxLskHnuL6L4c/giphy.gif)
+
 ---
 
