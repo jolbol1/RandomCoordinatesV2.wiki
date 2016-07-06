@@ -14,4 +14,5 @@ Warps allow admins to preset locations that when the random command is executed,
 **Step One:**
 
 1. Use the command /RC warp set {Name} - Where {Name} is the desired name of the warp
+
 This will set the warp, saved in warps.yml
