@@ -29,7 +29,7 @@ Portals allow players to be randomly teleported upon entering them. These portal
 
 ---
 
-### Deleting a Portal
+## Deleting a Portal
 
 In order to delete a portal, You must know its name. To see the list of portals use /RC Portal List
 
