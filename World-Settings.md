@@ -2,3 +2,12 @@
 ***
 
 # World Settings
+
+Using these commands, you can adjust the Max, Min and center for a specific world. By default they use the Max and Min in the config and the center is the spawn location.
+
+---
+
+### Center
+**Setting the center:**
+
+1. Stand in the location where you want the center to be and use command, /RC set {World} center - where {World} is the current world
