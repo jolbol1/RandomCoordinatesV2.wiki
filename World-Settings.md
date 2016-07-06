@@ -25,3 +25,11 @@ Using these commands, you can adjust the Max, Min and center for a specific worl
 1. Use the command /RC set {World} {Max/Min} {Number} - where {Number} is the Max/Min value you would like
 
 Example: /RC set world max 1000
+
+**Removing the Max/Min:**
+
+1. Use the command /RC set {World} {Max/Min} global
+
+Example: /RC set world max global
+
+---
