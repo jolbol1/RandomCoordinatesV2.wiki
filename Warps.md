@@ -6,3 +6,10 @@
 ---
 
 Warps allow admins to preset locations that when the random command is executed, the warp as to which that player will go to will be selected randomly. Randomly teleporting can be done via the command /RC warp or via changing the methods in the config (See Configuration Page)
+
+---
+
+### Setting a Warp
+
+**Step One:**
+1. Use the command /RC warp set {Name} - Where {Name} is the desired name of the warp
