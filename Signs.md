@@ -21,3 +21,6 @@ If done correctly, It should turn green and you're ready to go!
 1. Place down a sign, and on the first line type "[RandomCoords]"
 2. On line 2, Type the world name (Capitalisation matters!)
 
+**Example:**
+
+![World](http://i.imgur.com/8Jg62Ry.png)
