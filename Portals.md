@@ -34,6 +34,7 @@ Portals allow players to be randomly teleported upon entering them. These portal
 In order to delete a portal, You must know its name. To see the list of portals use /RC Portal List
 
 1. Use /RC Portal Delete {Name}
+
 * **{Name}** is the name of the portal you want to delete
 
 
