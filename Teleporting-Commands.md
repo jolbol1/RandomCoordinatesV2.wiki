@@ -19,7 +19,7 @@ This sets the boundary for teleporting, Maximum means that they cannot randomly 
 
 The maximum and minimum is a disntance, for example if the maximum and minimum are set to 1000 and 10 respectively, it will mean they can only teleport within 10 and 1000 blocks of the center, not within the coordinates 10 1000!.
 
-**Example, If max was set to 1024 and min set to 200, the player can only go to a destination in the green zone. **
+**Example, If max was set to 1024 and min set to 200, the player can only go to a destination in the green zone.**
 
 ![Example](http://i.imgur.com/265yW9U.png)
 
