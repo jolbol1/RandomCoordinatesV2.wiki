@@ -37,6 +37,10 @@ Portals allow players to be randomly teleported upon entering them. These portal
 
 ![Example](https://media.giphy.com/media/g1qvb5ShDnKjm/giphy.gif)
 
+**Example of portal creation with specific world:**
+
+![Test](https://media.giphy.com/media/pxzuGpYwm3rfG/giphy.gif)
+
 ---
 
 ## Deleting a Portal
