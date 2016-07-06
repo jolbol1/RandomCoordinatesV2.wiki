@@ -14,6 +14,7 @@ Portals allow players to be randomly teleported upon entering them. These portal
 1. Use command /RC wand to obtain the Random Wand.
 2. Left Click to select Position 1 (One corner of the portal)
 3. Right Click to select Position 2 (Corner of portal)
+---
 
 ### Step Two: Creating
 
