@@ -8,6 +8,8 @@
 
 * To get started, click on the relevant page below, or to the side!
 
+**Looking for a 1.8 Version Donwload? [CLICK HERE](http://bit.ly/RandomPre)**
+
 ## Pages:
 
 - [Features](https://github.com/jolbol1/RandomCoordinatesV2/wiki/Features)
