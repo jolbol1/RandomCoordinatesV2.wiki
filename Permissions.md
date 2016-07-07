@@ -1,0 +1,50 @@
+![Logo](http://i.imgur.com/AAKjFOE.png)
+***
+
+# Permissions
+
+---
+
+**Random.***  - This gives a player all the permissions listed below!
+
+---
+
+### Admin Permissions:
+
+**Random.Admin.*** - Gives a player all the Admin permissions
+
+**Random.Admin.All** - Allows usage of /RC all
+
+**Random.Admin.Settings** - Allows usage of /RC set
+
+**Random.Admin.Others** - Allows usage of /RC player
+
+**Random.Admin.Portals** - Allows usage of /RC portal
+
+**Random.Admin.Reload** - Allows usage of /RC reload
+
+**Random.Admin.Warp** - Allows usage of /RC warp set/delete
+
+**Random.Admin.Sign** - Allows the creation of RandomCoords signs
+
+**Random.Cooldown.Bypass** - Allows user to bypass the cooldown (Not included in Random.Admin.*)
+
+**Random.TBT.Bypass** - Allows user to bypass the Time Before Teleport (Not included in Random.Admin.*)
+
+---
+
+### Player Permissions
+
+**Random.Basic** -  Includes Random.PortalUse, Random.Command and Random.SignUse
+
+**Random.Command** - Allows usage of /RC command
+
+**Random.Warps** - Allows usage of /RC warp command
+
+**Random.OnJoin** - Allows player to be randomly teleported on FIRST join
+
+**Random.PortalUse** - Allows a player to use a portals
+
+**Random.SignUse** - Allows a player to use RandomCoords signs
+
+
