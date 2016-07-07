@@ -11,9 +11,22 @@ MinCoordinate: 0 - Sets the minimum coordinate that the random location must exc
 
 **CooldownTime: 5** - Sets the cooldown, aka the time after using the command they can use it again
 
+**CooldownApplys:** - Which methods the cooldown will apply to. Options include: Command, Warps, All, Others, Sign, Portals   
+ **- Command**
+
+ **- Warps**
+
 **InvulTime: 10** - The time after teleporting that the player is invulnerable from health loss
 
 **TimeBeforeTeleport: 5** - How long it takes after the command is typed, for them to be teleported.
+
+**TimeBeforeApplys:** - Which methods the time before teleport will apply to. Options include: Command, Warps, All, Others, Sign, Portals   
+
+ **- Command**
+
+ **- Warps**
+
+ **- Signs**
 
 **MaxAttempts: 20** - The number of times the plugin will generate a new location, if one is found to be unsafe. e.g If one types the /RC command, and the random coord generated is unsafe, it will check for a new location. This is the amount of times it will do so.
 
@@ -103,10 +116,8 @@ This sets the price for the specific method. E.g CommandCost: 10.0 would cost th
 
 **Limit: 0** - The number of times the player will be able to use the feature
 
-**LimitSign: true** - if true, When using signs, it will add to their usages.
+**LimiterApplys:** Which methods the time before teleport will apply to. Options include: Command, Warps, All, Others, Sign, Portals 
+  
+ **- Command**
 
-**LimitPortals: true** - if true, When using signs, it will add to their usages.
-
-**LimitWarps: true** - if true, When using signs, it will add to their usages.
-
-**LimitCommand: true** - if true, When using signs, it will add to their usages.
+ **- Warps**
