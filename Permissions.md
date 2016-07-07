@@ -47,6 +47,10 @@
 
 **Random.SignUse** - Allows a player to use RandomCoords signs
 
+**Random.Cooldown.Bypass** - Allows user to bypass the cooldown (Not included in Random.Admin.*)
+
+**Random.TBT.Bypass** - Allows user to bypass the Time Before Teleport (Not included in Random.Admin.*)
+
 ---
 
 
