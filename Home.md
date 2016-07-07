@@ -22,3 +22,5 @@
 
 - [World Settings](https://github.com/jolbol1/RandomCoordinatesV2/wiki/World-Settings)
 
+- [Permissions](https://github.com/jolbol1/RandomCoordinatesV2/wiki/Permissions)
+
