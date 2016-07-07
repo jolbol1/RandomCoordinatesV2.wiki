@@ -80,7 +80,7 @@ MinCoordinate: 0 - Sets the minimum coordinate that the random location must exc
 
  **- WOODEN_SWORD**
 
-# Teleport Method, Can be random or warps
+# Teleport Method
 
 Two options, warps or random. 
 
