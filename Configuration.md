@@ -125,6 +125,11 @@ This sets the price for the specific method. E.g CommandCost: 10.0 would cost th
 
 #Circular Radius Setting
 
+**This is what circular radius is, where green = random teleports.
+![](http://i.imgur.com/1oC9kxH.png)
+
+The radius of this circle is the world or default Max.
+
 **CircleRadiusDefault: true** If true, Circular radius will be used on all worlds as default.
 
 **CircleRadiusWorlds:** Any worlds in this list will use a circular radius, even if above is false.
