@@ -125,7 +125,7 @@ This sets the price for the specific method. E.g CommandCost: 10.0 would cost th
 
 #Circular Radius Setting
 
-**CircleRadiusDefault:** If true, Circular radius will be used on all worlds as default.
+**CircleRadiusDefault: true** If true, Circular radius will be used on all worlds as default.
 
 **CircleRadiusWorlds:** Any worlds in this list will use a circular radius, even if above is false.
  ** - example** 
