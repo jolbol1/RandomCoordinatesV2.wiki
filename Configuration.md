@@ -73,7 +73,7 @@ MinCoordinate: 0 - Sets the minimum coordinate that the random location must exc
 **OnJoin: false** - If true, The player will teleport on FIRST join
 
 **OnJoinCommand: none** - When teleporting on FIRST join, it will force the player to do this command. none for no command
-
+(This can also be a list if you want multiple commands to run on first join!)
 **BonusChest: false** - When teleporting on FIRST join, a chest will spawn next to the player with the items listed below
 
 **BonusChestItems:** - The items to fill the FIRST join chest ([See Item List](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)) - Essentials kits can also be used, Do Essentials,{kitName}. e.g Essentials,tools
