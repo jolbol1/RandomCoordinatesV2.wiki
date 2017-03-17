@@ -21,3 +21,6 @@ Within the RandomCoords folder, You will find a file called SkyBlockSave.yml thi
 * **SkyBlockWorlds:** - The words that you want this feature to be used in.
 
 
+## End Worlds?
+My plugin can work to find random coordinates in the end world without throwing players into the void. This method, however, can be slow. If you add end worlds to the SkyBlockWorlds, It will override this function and allow them to be teleported into the void, with a block below them obviously. This is far quicker and I recommend it.
+
