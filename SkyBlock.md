@@ -18,6 +18,6 @@ Within the RandomCoords folder, You will find a file called SkyBlockSave.yml thi
 
 * **SkyBlock: BEDROCK** - This is the block that you would like to appear underneath the player
 * **AutoRemove: true** - Whether or not you would like the block to disappear once the player is of it (Like in above example)
-**SkyBlockWorlds:** - The words that you want this feature to be used in.
-- RandomExample
+* **SkyBlockWorlds:** - The words that you want this feature to be used in.
+
 
