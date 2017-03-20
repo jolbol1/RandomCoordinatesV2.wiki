@@ -54,7 +54,7 @@ These are:
 - **Max** - Typing a number after this sets this number as max
 - **Min** - Typing a number after this sets this number as min
 - **Center** - Typing this sets your current location to the center
-- **Remove/Delete/Global - This will reset any of the above to default values.
+- **Remove/Delete/Global** - This will reset any of the above to default values.
 - **{max:{Number}}** - This will set the max to {Number}
 - **{min:{Number}}** - This will set the min to {Number}
 
