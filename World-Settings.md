@@ -30,7 +30,6 @@ The maximum and minimum is a disntance, for example if the maximum and minimum a
 1. Use the command /RC set **{World}** center remove
 
 ---
-
 ### Max / Min
 
 **Setting the Max/Min:**
@@ -46,3 +45,27 @@ Example: /RC set world max 1000
 Example: /RC set world max global
 
 ---
+### Advanced Usage
+These commands have several optional flags, allowing for some advanced usage.
+
+Compulsory Flag: {World} - Must be specified for the world's settings we are using. Can be placed anywhere.
+
+These are:
+- **Max** - Typing a number after this sets this number as max
+- **Min** - Typing a number after this sets this number as min
+- **Center** - Typing this sets your current location to the center
+- **Remove/Delete/Global - This will reset any of the above to default values.
+- **{max:{Number}}** - This will set the max to {Number}
+- **{min:{Number}}** - This will set the min to {Number}
+
+### Advanced Examples
+- **/RC set world center** - Sets the world center to the current location
+- **/RC set world center max 1000 min 200** - Sets the world center to the current location, The max to 1000 and the min to 200
+- **/RC set max 1000 min 200 world** - Sets the world max to 1000 and min to 200
+- **/RC set min:200 1000 world** - Sets the world min to 200 and max to 1000, Note here we have to use min: to specify a the minimum before the maximum.
+- **/RC set world center remove** - Will reset the center of the world
+- **/RC set world max remove** - Will set the world max to default.
+- **/RC set world center max min** - Will remove the world center, max and minimum.
+
+
+
