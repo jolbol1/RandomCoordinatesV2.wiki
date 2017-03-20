@@ -8,6 +8,7 @@
 Warps allow admins to preset locations that when the random command is executed, the warp as to which that player will go to will be selected randomly. Randomly teleporting can be done via the command /RC warp or via changing the methods in the config (See Configuration Page)
 
 **/RC Warp List** - Lists all of the set warps
+**/RC Warp List {World}** - Lists all of the warps in World
 
 ---
 
