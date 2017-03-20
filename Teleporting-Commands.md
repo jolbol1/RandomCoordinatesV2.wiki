@@ -3,6 +3,8 @@
 
 # Random Commands:
 
+Below is the basic usage for these commands, See further down for Advanced usage.
+
 * **/RC** - When used, the player will teleport to a random location using the worlds settings for maximum and minimum
 
 * **/RC Player {Name} {World} {Max} {Min}** - When used, you will teleport {Name} to a random location
@@ -12,14 +14,45 @@
 * **/RC Warp {World}** - Teleport the player to a random warp (See Warps for More)
 
 * **{World} {Max} {Min} are not required, but can be specified if wanted. e.g You can just do /RC Player {Name}**
-
 ---
+##/RC Player
+This command also comes with multiple flags and usage methods.
+
+- The Only Tag You need to run this command is {Name}.
+
+Optional Flags include:
+- {Max} - The maximum cooridnate they can teleport too, Must be a number.
+- {Min} - the minimum coordinate they can teleport too, Must be a number.
+- (max:{Number}} - The same as Max, but used to be placed after min.
+- {min:{Number}} - The same as Min, But can be on its own or placed before max.
+
+
+Here are some examples
+
+**Examples**
+**/RC player Jolbol1 world 1000 200** (This will randomly teleport Jolbol1 in World with a Max of 1000 and a min of 200)
+This could also be ordered/written like so:
+- /RC player world 1000 200 Jolbol1
+- /RC player world Jolbol1 1000 200
+- /RC player 1000 world Jolbol1 200
+- /RC player 1000 Jolbol1 world 200
+- /RC player Jolbol1 world min:200 max:1000
+
+Again, many of these flags are optional. 
+
+Basic usage could just be /RC Player Jolbol1 - This would teleport Jolbol1 randomly within his current world, and with the Max/Min settings defined in the config.
+
+Further Examples:
+- /RC player Jolbol1 min:200 - would teleport Jolbol1 in his current world with a min of 200
+- /RC player Jolbol1 1000 - would teleport Jolbol1 in his current world with a max of 1000
+- /RC player Jolbol1 custom_world - would teleport Jolbol1 into custom_world with the default settings for that world
+- /RC player Jolbol1 custom_world 1000 200 - would teleport Jolbol1 into custom_world with a max of 1000 and min of 200
 
 ### {Max} and {Min}
 
 This sets the boundary for teleporting, Maximum means that they cannot randomly teleport to a location beyond that coordinate and Minimum means they cannot teleport to a location before that coordinate. This creates a square boundary.
 
-The maximum and minimum is a disntance, for example if the maximum and minimum are set to 1000 and 10 respectively, it will mean they can only teleport within 10 and 1000 blocks of the center, not within the coordinates 10 1000!.
+The maximum and minimum is a distance, for example if the maximum and minimum are set to 1000 and 10 respectively, it will mean they can only teleport within 10 and 1000 blocks of the center, not within the coordinates 10 1000!.
 
 **Example, If max was set to 1024 and min set to 200, the player can only go to a destination in the green zone.**
 
