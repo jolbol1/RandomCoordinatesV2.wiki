@@ -12,6 +12,9 @@ Below is the basic usage of these commands, See further down for Advanced usage.
 * **/RC All {World} {Max} {Min}** - Teleports all players on server to a random location (A different one for each)
 
 * **/RC Warp {World}** - Teleport the player to a random warp (See Warps for More)
+* **/RC Warp {Player}** - Teleports {Player} to a random warp.
+* **/RC Warp {World} {Player}** - Combines both above examples.
+
 
 * **{World} {Max} {Min} are not required, but can be specified if wanted. E.g., You can just do /RC Player {Name}**
 ---
