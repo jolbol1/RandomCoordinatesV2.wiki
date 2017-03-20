@@ -3,9 +3,9 @@
 
 # Random Commands:
 
-Below is the basic usage for these commands, See further down for Advanced usage.
+Below is the basic usage of these commands, See further down for Advanced usage.
 
-* **/RC** - When used, the player will teleport to a random location using the worlds settings for maximum and minimum
+* **/RC** - When used, the player will teleport to a random location using the world's settings for maximum and minimum
 
 * **/RC Player {Name} {World} {Max} {Min}** - When used, you will teleport {Name} to a random location
 
@@ -13,17 +13,17 @@ Below is the basic usage for these commands, See further down for Advanced usage
 
 * **/RC Warp {World}** - Teleport the player to a random warp (See Warps for More)
 
-* **{World} {Max} {Min} are not required, but can be specified if wanted. e.g You can just do /RC Player {Name}**
+* **{World} {Max} {Min} are not required, but can be specified if wanted. E.g., You can just do /RC Player {Name}**
 ---
-##/RC Player
+##RC Player
 This command also comes with multiple flags and usage methods.
 
 - The Only Tag You need to run this command is {Name}.
 
 Optional Flags include:
-- {Max} - The maximum cooridnate they can teleport too, Must be a number.
+- {Max} - The maximum coordinate they can teleport too, Must be a number.
 - {Min} - the minimum coordinate they can teleport too, Must be a number.
-- (max:{Number}} - The same as Max, but used to be placed after min.
+- (max:{Number}} - The same as Max, but used to be placed after the min.
 - {min:{Number}} - The same as Min, But can be on its own or placed before max.
 
 
@@ -52,10 +52,10 @@ Further Examples:
 
 This sets the boundary for teleporting, Maximum means that they cannot randomly teleport to a location beyond that coordinate and Minimum means they cannot teleport to a location before that coordinate. This creates a square boundary.
 
-The maximum and minimum is a distance, for example if the maximum and minimum are set to 1000 and 10 respectively, it will mean they can only teleport within 10 and 1000 blocks of the center, not within the coordinates 10 1000!.
+The maximum and minimum are a distance, for example, if the maximum and minimum are set to 1000 and 10 respectively, it will mean they can only teleport within 10 and 1000 blocks of the centre, not within the coordinates 10 1000!.
 
-**Example, If max was set to 1024 and min set to 200, the player can only go to a destination in the green zone.**
+**Example, If Max was set to 1024 and min set to 200, the player could only go to a destination in the green zone.**
 
 ![Example](http://i.imgur.com/265yW9U.png)
 
-**As stated above, the Max Min are a distance, so if the center was set to X: 100, Z: 100 the above would still be true, but the center coord would be 100, 100 (See World Settings for More)**
+**As stated above, the Max-Min are a distance, so if the centre was set to X: 100, Z: 100 the above would still be true, but the centre coord would be 100, 100 (See World Settings for More)**
