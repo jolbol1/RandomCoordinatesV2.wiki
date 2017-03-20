@@ -56,4 +56,35 @@ In order to delete a portal, You must know its name. To see the list of portals 
 ![Example](https://media.giphy.com/media/zxLskHnuL6L4c/giphy.gif)
 
 ---
+## Advanced Creation / Command Usage
 
+The portal commands come with many flags, Allowing you to use the commands in multiple ways.
+
+The compulsory flags are:
+- **{Name}** - The name of the portal.
+- **Create/Delete/List** - What you want to happen.
+
+Optional:
+- **{toWorld}** - The world the portal should randomly teleport them in.
+- **{Max}** - Should be a number, Will set the max for teleporting with the portal.
+- **{Min}** - Should be a number, Will set the min for teleporting with the portal.
+- **{max:{Number}}** - Will set the max for teleporting with the portal.
+- **{min:{Number}}** - Will set the min for teleporting with the portal.
+
+### RC portal Create
+
+Examples:
+- **/RC portal create portalName** - Will create a portal from the wand, For the world the player is in.
+- **/RC portal portalName create** - Same as above, showing multiple variances in command
+- **/RC portal create portalName 1000 10** - Same as above, however, the portal now has a custom max of 1000, and min of 200 for the world its teleporting in.
+- **/RC portal create portalName 1000** - Same as above, however the portal now has a custom max of 1000, and uses the default min.
+- **/RC portal create portalName min:200 max:1000** - Same as above, however, the portal now has a custom max of 1000, and min of 200 for the world its teleporting in.
+- **/RC portal create portalName min:200 max:1000 world_nether** - Same as above, however the world we teleport to is world_nether.
+
+These examples should show you that you are able to order these in anyway.
+
+### RC portal list
+
+Using **/RC portal list** will give you all the portals that are created.
+
+However, you can also do **/RC portal list {World}** to see all the portals in {World}
