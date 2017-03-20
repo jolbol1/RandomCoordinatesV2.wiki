@@ -30,7 +30,9 @@ Optional Flags include:
 Here are some examples
 
 **Examples**
-**/RC player Jolbol1 world 1000 200** (This will randomly teleport Jolbol1 in World with a Max of 1000 and a min of 200)
+
+- **/RC player Jolbol1 world 1000 200** (This will randomly teleport Jolbol1 in World with a Max of 1000 and a min of 200)
+
 This could also be ordered/written like so:
 - **/RC player world 1000 200 Jolbol1**
 - **/RC player world Jolbol1 1000 200**
