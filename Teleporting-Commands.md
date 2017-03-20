@@ -70,7 +70,7 @@ Here are some examples
 
 **Examples**
 
-- **/RC all world 1000 200 ** (This will randomly teleport all players on the server randomly in World, with a max of 1000 and a min of 200)
+- **/RC all world 1000 200** (This will randomly teleport all players on the server randomly in World, with a max of 1000 and a min of 200)
 
 This could also be ordered/written like so:
 - **/RC all 1000 200 world**
