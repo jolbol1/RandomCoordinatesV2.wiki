@@ -84,10 +84,10 @@ Again, many of these flags are optional.
 Basic usage could just be /RC All - This would teleport all players on the server, within their world respectively.
 
 Further Examples:
-- **/RC all world_nether world - would teleport all players in world, to world_nether
+- **/RC all world_nether world** - would teleport all players in world, to world_nether
 - **/RC all 1000 200** - Would teleport all players within their worlds respectively with a max of 1000 and min of 200
-- **/RC all from:world to:world_nether - Would teleport all players from World to world_nether
-- **/RC all from:world to:world_nether 1000 200** - would teleport all players from world to world_nether with a maximum of 1000 and minimum of 200.
+- **/RC all from:world to:world_nether** - Would teleport all players from World to world_nether
+- **/RC all from:world to:world_nether** 1000 200** - would teleport all players from world to world_nether with a maximum of 1000 and minimum of 200.
 ---
 ### {Max} and {Min}
 
