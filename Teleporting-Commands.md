@@ -23,7 +23,7 @@ This command also comes with multiple flags and usage methods.
 
 - The Only Tag You need to run this command is {Name}.
 
-** FOR /RC {playerName} COMMAND USAGE IS THE SAME AS /RC player JSUT WITHOUT player AT START **
+**FOR /RC {playerName} COMMAND USAGE IS THE SAME AS /RC player JSUT WITHOUT player AT START**
 
 
 Optional Flags include:
