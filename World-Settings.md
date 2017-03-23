@@ -65,7 +65,7 @@ These are:
 - **/RC set min:200 1000 world** - Sets the world min to 200 and max to 1000, Note here we have to use min: to specify a the minimum before the maximum.
 - **/RC set world center remove** - Will reset the center of the world
 - **/RC set world max remove** - Will set the world max to default.
-- **/RC set world center max min** - Will remove the world center, max and minimum.
+- **/RC set world center max min remove** - Will remove the world center, max and minimum.
 
 
 
