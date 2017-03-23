@@ -53,7 +53,7 @@
 
 ---
 
-###Region Permissions
+### Region Permissions
 
 **Random.Region.Others** - Allows you to teleport others randomly in a region (/RC region [regionName] {player})
 
