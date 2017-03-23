@@ -53,4 +53,14 @@
 
 ---
 
+###Region Permissions
+
+**Random.Region.Others** - Allows you to teleport others randomly in a region (/RC region [regionName] {player})
+
+**Random.Region.Command** - Allows usage of the /RC region command.
+
+**Random.Regions.{RegionName}** - Allows a player to teleport randomly within {regionName} (/RC region {regionName})
+
+**Random.Regions.* ** - Same as above yet this allows them to teleport randomly in all regions.
+
 
