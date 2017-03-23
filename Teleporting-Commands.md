@@ -18,10 +18,13 @@ Below is the basic usage of these commands, See further down for Advanced usage.
 
 * **{World} {Max} {Min} are not required, but can be specified if wanted. E.g., You can just do /RC Player {Name}**
 ---
-## RC Player
+## RC Player / RC {PlayerName}
 This command also comes with multiple flags and usage methods.
 
 - The Only Tag You need to run this command is {Name}.
+
+** FOR /RC {playerName} COMMAND USAGE IS THE SAME AS /RC player JSUT WITHOUT player AT START **
+
 
 Optional Flags include:
 - **{Max}** - The maximum coordinate they can teleport too, Must be a number.
