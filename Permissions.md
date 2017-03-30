@@ -27,6 +27,10 @@
 
 **Random.Admin.Sign** - Allows the creation of RandomCoords signs
 
+**Random.Admin.Radius** - Allows the player to use /RC radius command.
+
+**Random.Limiter.Bypass** - Allows the player to bypass the limiter if active.
+
 **Random.Cooldown.Bypass** - Allows user to bypass the cooldown (Not included in Random.Admin.*)
 
 **Random.TBT.Bypass** - Allows user to bypass the Time Before Teleport (Not included in Random.Admin.*)
