@@ -29,6 +29,8 @@
 
 **Random.Admin.Radius** - Allows the player to use /RC radius command.
 
+**Random.Admin.Chest** - Allows the player to set BonusChests using the /RC Chest Command
+
 **Random.Limiter.Bypass** - Allows the player to bypass the limiter if active.
 
 **Random.Cooldown.Bypass** - Allows user to bypass the cooldown (Not included in Random.Admin.*)
